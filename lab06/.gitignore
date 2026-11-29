@@ -1,0 +1,6 @@
+.venv/
+.ruff_cache/
+__pycache__/
+langtest_data.csv
+homework/outputs/
+*.html
