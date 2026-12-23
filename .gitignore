@@ -10,3 +10,5 @@ volumes/
 *.big*
 
 *key*
+
+lab09/app/data/
