@@ -1,6 +1,7 @@
 _project*
 
 __pycache__/
+.venv
 
 *.zip
 *.model
