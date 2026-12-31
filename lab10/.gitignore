@@ -3,3 +3,5 @@
 .pulumi
 .pulumi-home
 .pulumi-state
+
+secret
