@@ -1,0 +1,5 @@
+encryptionsalt: v1:mEtuEgJiCtD2dXgxck2daQ==:v1:S1KddKqWfz+jVAgj:OvMG2h70QlDcb+Yl5Kr3MUcFyXv9Fw==
+config:
+  iac:github_token:
+    secure: v1:QAL1B8Ek9Z7T7PDr:aYvhuyd2efF3lCi1EkMCa1MUXjblcmq9CE02CUTvIzWOdOsEQZstnkFptHsVwHpnGvYl6/0adKA=
+  iac:repo_visibility: public

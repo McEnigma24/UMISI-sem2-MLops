@@ -1,4 +1,5 @@
 .venv/
 .env
+.pulumi
 .pulumi-home
 .pulumi-state
