@@ -5,3 +5,4 @@
 .pulumi-state
 
 secret
+Pulumi.*.yaml
