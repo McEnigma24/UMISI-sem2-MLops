@@ -1,0 +1,42 @@
+name: CI/CD workflow
+
+on: workflow_dispatch
+
+# given: workflow-level env vars (see "Workflow contexts" below)
+env:
+ AWS_REGION: us-east-1
+ ECR_REPOSITORY: sentiment-app-onnx  # must match the repository created in Exercise 1
+
+defaults:
+ run:
+   working-directory: lab11
+
+jobs:
+ integration:
+   name: checks_and_tests
+   runs-on: ubuntu-latest
+   steps:
+     - name: Checkout code repo
+       uses: actions/checkout@v7
+
+     - name: Setup uv
+       uses: astral-sh/setup-uv@v10.4.2
+
+     - name: Install dependencies
+       run: uv sync --group integration
+
+     - name: Ruff check
+       run: uv run ruff check .
+
+     - name: Pytests
+       run: uv run pytest tests/ -v
+
+     - name: Show run info
+       run: |
+         echo "SHA: ${{ github.sha }}"
+         echo "Run ID: ${{ github.run_id }}"
+
+     - name: Show region
+       run: echo "Deploying to ${{ env.AWS_REGION }}"
+
+

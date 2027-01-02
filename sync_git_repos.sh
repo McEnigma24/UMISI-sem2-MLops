@@ -14,7 +14,7 @@ if [[ -n "$(git -C "$ROOT" status --porcelain)" ]]; then
     exit 1
   fi
   git -C "$ROOT" add -A
-  git -C "$ROOT" commit --no-verify -m "quick"
+  git -C "$ROOT" commit --no-verify -m "fast"
   git -C "$ROOT" push
 else
   echo "Brak zmian — nic do commita."
